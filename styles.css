@@ -1118,18 +1118,3 @@ a {
         scroll-behavior: auto !important;
     }
 }
-.hero-art {
-    background: transparent !important;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.hero-art img {
-    background: transparent;
-    width: 100%;
-    height: auto;
-    object-fit: contain;
-    mix-blend-mode: normal;
-    display: block;
-}
