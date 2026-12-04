@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUDA BEAUTY | Beauty Begins Here</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="nav">
+        <a href="index.html" class="logo">
+            HUDA <span>BEAUTY</span>
+        </a>
+
+        <button class="nav-toggle" id="nav-toggle">☰</button>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="#bestsellers">Bestsellers</a>
+            <a href="#about">Our Story</a>
+        </nav>
+
+        <button class="cart-btn" id="cart-open">
+            Bag <span id="cart-count">0</span>
+        </button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-inner">
+        <div class="hero-content">
+            <p class="eyebrow">BEAUTY WITHOUT LIMITS</p>
+
+            <h1>Unleash Your<br>
+                <span>Inner Beauty.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover your next beauty obsession.
+                From iconic lip looks to flawless foundations,
+                your beauty journey starts here.
+            </p>
+
+            <a href="shop.html" class="btn-primary">
+                SHOP THE COLLECTION
+            </a>
+
+            <div class="hero-note">
+                <span>✦</span> YOUR BEAUTY. YOUR RULES.
+            </div>
+        </div>
+
+        <div class="hero-art">
+            <img src="images/banner.png" alt="Huda Beauty makeup collection">
+        </div>
+    </div>
+</section>
+
+<section class="perks">
+    <div class="perks-grid">
+        <div class="perk">
+            <span>✦</span>
+            <div>
+                <h3>ICONIC BEAUTY</h3>
+                <p>Discover your signature look</p>
+            </div>
+        </div>
+
+        <div class="perk">
+            <span>♡</span>
+            <div>
+                <h3>BEAUTY YOU LOVE</h3>
+                <p>Products worth obsessing over</p>
+            </div>
+        </div>
+
+        <div class="perk">
+            <span>✧</span>
+            <div>
+                <h3>GLOW YOUR WAY</h3>
+                <p>Make every moment yours</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="bestsellers">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">THE BEAUTY EDIT</p>
+            <h2>Our <span>Bestsellers</span></h2>
+        </div>
+
+        <a href="shop.html" class="text-link">SHOP ALL PRODUCTS →</a>
+    </div>
+
+    <div class="product-grid" id="home-products"></div>
+</section>
+
+<section class="beauty-banner" id="about">
+    <div class="beauty-banner-content">
+        <p class="eyebrow">A LITTLE MORE YOU</p>
+        <h2>Beauty is an<br><span>Expression.</span></h2>
+        <p>
+            Play with colour. Create your own rules.
+            Celebrate every version of yourself.
+        </p>
+        <a href="shop.html" class="btn-primary">EXPLORE BEAUTY</a>
+    </div>
+</section>
+
+<section class="newsletter">
+    <p class="eyebrow">THE HUDA BEAUTY WORLD</p>
+    <h2>Stay in the <span>Glow.</span></h2>
+    <p>Discover beauty inspiration and the latest collection.</p>
+
+    <form id="newsletter-form">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit">JOIN US</button>
+    </form>
+</section>
+
+<footer class="footer">
+    <a href="index.html" class="logo">HUDA <span>BEAUTY</span></a>
+    <p>Beauty begins with you.</p>
+    <p class="copyright">© 2026 HUDA BEAUTY. STUDENT PROJECT.</p>
+</footer>
+
+<div class="cart-overlay" id="cart-overlay"></div>
+
+<aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+        <h2>Your Beauty Bag</h2>
+        <button id="cart-close" class="close-btn">×</button>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Subtotal</span>
+            <strong id="cart-total">GH₵0.00</strong>
+        </div>
+
+        <button class="btn-primary checkout-btn" id="checkout-open">
+            PROCEED TO CHECKOUT
+        </button>
+
+        <button class="continue-shopping" id="continue-shopping">
+            Continue Shopping
+        </button>
+    </div>
+</aside>
+
+<div class="checkout-overlay" id="checkout-overlay">
+    <div class="checkout-modal">
+        <div class="checkout-header">
+            <div>
+                <p class="eyebrow">COMPLETE YOUR ORDER</p>
+                <h2>Checkout</h2>
+            </div>
+            <button class="close-btn" id="checkout-close">×</button>
+        </div>
+
+        <form id="checkout-form">
+
+            <h3>Contact Information</h3>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="full-name">Full Name *</label>
+                    <input type="text" id="full-name" name="fullName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" placeholder="0240000000" required>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email">
+                </div>
+            </div>
+
+            <h3>Delivery Address</h3>
+
+            <div class="form-grid">
+                <div class="form-group full-width">
+                    <label for="address">House Number / Street Address *</label>
+                    <input type="text" id="address" name="address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="city">Town / City *</label>
+                    <input type="text" id="city" name="city" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="region">Region *</label>
+                    <select id="region" name="region" required>
+                        <option value="">Select Region</option>
+                        <option>Greater Accra</option>
+                        <option>Ashanti</option>
+                        <option>Central</option>
+                        <option>Eastern</option>
+                        <option>Western</option>
+                        <option>Western North</option>
+                        <option>Volta</option>
+                        <option>Oti</option>
+                        <option>Northern</option>
+                        <option>Savannah</option>
+                        <option>North East</option>
+                        <option>Upper East</option>
+                        <option>Upper West</option>
+                        <option>Bono</option>
+                        <option>Bono East</option>
+                        <option>Ahafo</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="landmark">Nearby Landmark</label>
+                    <input type="text" id="landmark" name="landmark" placeholder="A nearby school, shop or landmark">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="delivery-notes">Delivery Instructions</label>
+                    <textarea id="delivery-notes" name="deliveryNotes" rows="3" placeholder="Any additional information for delivery"></textarea>
+                </div>
+            </div>
+
+            <h3>Payment Method</h3>
+
+            <div class="form-group">
+                <label for="payment">Choose Payment Method *</label>
+                <select id="payment" name="payment" required>
+                    <option value="">Select Payment Method</option>
+                    <option value="mobile-money">Mobile Money</option>
+                    <option value="cash">Cash on Delivery</option>
+                    <option value="bank-transfer">Bank Transfer</option>
+                </select>
+            </div>
+
+            <div class="checkout-summary">
+                <div>
+                    <span>Subtotal</span>
+                    <strong id="checkout-subtotal">GH₵0.00</strong>
+                </div>
+
+                <div>
+                    <span>Delivery</span>
+                    <strong>Confirmed after order</strong>
+                </div>
+
+                <div class="summary-total">
+                    <span>Order Total</span>
+                    <strong id="checkout-total">GH₵0.00</strong>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary checkout-submit">
+                PLACE ORDER
+            </button>
+
+            <p class="form-note">
+                This is a student demonstration website.
+                No real payment will be processed.
+            </p>
+        </form>
+    </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="products.js"></script>
+<script src="cart.js"></script>
+<script src="home.js"></script>
+
+</body>
+</html>
