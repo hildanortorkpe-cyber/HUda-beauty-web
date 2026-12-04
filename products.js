@@ -5,7 +5,7 @@ const PRODUCTS = [
         category: "Face",
         price: 450,
         description: "A silky setting powder for a smooth, flawless finish.",
-        image: "images/bake loose powder.jpeg",
+        image: "bake loose powder.jpeg",
         badge: "BESTSELLER",
         featured: 1
     },
@@ -15,7 +15,7 @@ const PRODUCTS = [
         category: "Face",
         price: 520,
         description: "Full coverage foundation with a beautiful skin finish.",
-        image: "images/fiundation (1).jpeg",
+        image: "fiundation (1).jpeg",
         badge: "ICONIC",
         featured: 1
     },
@@ -25,7 +25,7 @@ const PRODUCTS = [
         category: "Lips",
         price: 280,
         description: "Rich colour with a creamy, comfortable texture.",
-        image: "images/lipstick.jpeg",
+        image: "lipstick.jpeg",
         badge: "POPULAR",
         featured: 1
     },
@@ -35,7 +35,7 @@ const PRODUCTS = [
         category: "Lips",
         price: 300,
         description: "A bold matte lip for your unforgettable moments.",
-        image: "images/lip matte.jpeg",
+        image: "lip matte.jpeg",
         badge: "",
         featured: 1
     },
@@ -45,7 +45,7 @@ const PRODUCTS = [
         category: "Eyes",
         price: 650,
         description: "Beautiful shades for soft glam and dramatic looks.",
-        image: "images/eyeshadow.jpeg",
+        image: "eyeshadow.jpeg",
         badge: "FAN FAVOURITE",
         featured: 1
     },
@@ -55,7 +55,7 @@ const PRODUCTS = [
         category: "Eyes",
         price: 320,
         description: "Buildable volume and definition for your lashes.",
-        image: "images/mascara.jpeg",
+        image: "mascara.jpeg",
         badge: "",
         featured: 0
     },
@@ -65,7 +65,7 @@ const PRODUCTS = [
         category: "Face",
         price: 400,
         description: "Lightweight coverage with a fresh, radiant look.",
-        image: "images/glowish.jpeg",
+        image: "glowish.jpeg",
         badge: "GLOW",
         featured: 0
     },
@@ -75,7 +75,7 @@ const PRODUCTS = [
         category: "Lips",
         price: 180,
         description: "Define and shape your lips with rich colour.",
-        image: "images/pencil.jpeg",
+        image: "pencil.jpeg",
         badge: "",
         featured: 0
     },
@@ -85,7 +85,7 @@ const PRODUCTS = [
         category: "Face",
         price: 350,
         description: "A soft blush for a fresh pop of colour.",
-        image: "images/liquid blush.webp",
+        image: "liquid blush.webp",
         badge: "NEW",
         featured: 0
     },
@@ -95,7 +95,7 @@ const PRODUCTS = [
         category: "Face",
         price: 480,
         description: "A luminous glow that catches every light.",
-        image: "images/highlighter.jpeg",
+        image: "highlighter.jpeg",
         badge: "",
         featured: 0
     },
@@ -105,7 +105,7 @@ const PRODUCTS = [
         category: "Eyes",
         price: 420,
         description: "Everyday nude shades for effortless beauty.",
-        image: "images/nude.jpeg",
+        image: "nude.jpeg",
         badge: "",
         featured: 0
     },
@@ -115,7 +115,7 @@ const PRODUCTS = [
         category: "Lips",
         price: 250,
         description: "A nourishing lip balm for a soft finish.",
-        image: "images/silk balm.jpeg",
+        image: "silk balm.jpeg",
         badge: "",
         featured: 0
     },
@@ -125,7 +125,7 @@ const PRODUCTS = [
         category: "Face",
         price: 330,
         description: "Blendable coverage for a bright, even look.",
-        image: "images/concealer.jpeg",
+        image: "concealer.jpeg",
         badge: "",
         featured: 0
     },
@@ -135,7 +135,7 @@ const PRODUCTS = [
         category: "Eyes",
         price: 290,
         description: "A sparkling finish for your special looks.",
-        image: "images/liquid eyeshadow.jpeg",
+        image: "liquid eyeshadow.jpeg",
         badge: "",
         featured: 0
     }
