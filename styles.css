@@ -134,7 +134,7 @@ a {
     overflow: hidden;
     background:
         linear-gradient(90deg, rgba(42, 10, 24, 0.92), rgba(65, 18, 39, 0.70), rgba(65, 18, 39, 0.15)),
-        url('./images/hero-background.jpeg') center/cover no-repeat;
+        url('.hero-background.jpeg') center/cover no-repeat;
     color: white;
 }
 
@@ -436,7 +436,7 @@ a {
 .beauty-banner {
     background:
         linear-gradient(90deg, rgba(43, 11, 25, 0.90), rgba(43, 11, 25, 0.55)),
-        url("./images/woman.jpeg") center/cover no-repeat;
+        url(".woman.jpeg") center/cover no-repeat;
     min-height: 420px;
     display: flex;
     align-items: center;
@@ -537,7 +537,7 @@ a {
     padding: 85px 5%;
     background:
         linear-gradient(rgba(53, 16, 31, 0.84), rgba(53, 16, 31, 0.84)),
-        url('./images/hero-background.jpeg') center/cover no-repeat;
+        url('.hero-background.jpeg') center/cover no-repeat;
     color: white;
 }
 
